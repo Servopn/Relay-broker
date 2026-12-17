@@ -55,7 +55,7 @@ macOS 版单独一条版本线，和 Windows 的更新检查互不影响：
 
 | 项 | 约定 |
 |----|------|
-| Tag | `mac-v<版本号>`，例如 `mac-v2.2.1` |
+| Tag | `mac-v<版本号>`，例如 `mac-v2.2.2` |
 | 资产 | `YonyouBroker-<版本>-mac-arm64.dmg` |
 | 说明 | 标题用 `YonyouBroker mac 版 <版本>`，正文写更新日志；发布时不要勾选 “Set as the latest release” |
 
